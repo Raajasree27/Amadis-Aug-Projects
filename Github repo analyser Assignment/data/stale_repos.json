@@ -1,0 +1,16 @@
+[
+  {
+    "name": "react",
+    "stars": 210000,
+    "forks": 44000,
+    "commit_count": 12000,
+    "last_update": "2024-12-01"
+  },
+  {
+    "name": "flask",
+    "stars": 63000,
+    "forks": 12000,
+    "commit_count": 4000,
+    "last_update": "2023-11-20"
+  }
+]

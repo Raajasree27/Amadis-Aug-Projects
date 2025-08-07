@@ -1,0 +1,30 @@
+[
+  {
+    "name": "next.js",
+    "stars": 133662,
+    "forks": 29009,
+    "commit_count": 3293,
+    "last_update": "2025-08-07"
+  },
+  {
+    "name": "TypeScript",
+    "stars": 105529,
+    "forks": 12950,
+    "commit_count": 6029,
+    "last_update": "2025-08-07"
+  },
+  {
+    "name": "django",
+    "stars": 84502,
+    "forks": 32772,
+    "commit_count": 355,
+    "last_update": "2025-08-07"
+  },
+  {
+    "name": "react",
+    "stars": 237922,
+    "forks": 49070,
+    "commit_count": 1016,
+    "last_update": "2025-01-19"
+  }
+]

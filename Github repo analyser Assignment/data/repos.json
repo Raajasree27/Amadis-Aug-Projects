@@ -1,0 +1,30 @@
+[
+  {
+    "name": "react",
+    "stars": 210000,
+    "forks": 44000,
+    "commit_count": 12000,
+    "last_update": "2024-12-01T10:30:00"
+  },
+  {
+    "name": "express",
+    "stars": 60000,
+    "forks": 10000,
+    "commit_count": 8000,
+    "last_update": "2025-06-15T14:20:00"
+  },
+  {
+    "name": "django",
+    "stars": 70000,
+    "forks": 29000,
+    "commit_count": 9500,
+    "last_update": "2025-07-01T09:00:00"
+  },
+  {
+    "name": "flask",
+    "stars": 63000,
+    "forks": 12000,
+    "commit_count": 4000,
+    "last_update": "2023-11-20T16:45:00"
+  }
+]

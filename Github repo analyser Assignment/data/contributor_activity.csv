@@ -1,0 +1,5 @@
+repo_name,contributor_count,total_commits,avg_commits_per_contributor
+react,30,14931,497.7
+TypeScript,30,28882,962.7333333333333
+django,30,23673,789.1
+next.js,30,20721,690.7
